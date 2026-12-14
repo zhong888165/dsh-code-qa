@@ -1,0 +1,5 @@
+# 代码问答台 bundle patch：向 profile 的插件名册追加一个宿主行。
+# 该行负责文件扫描 / 模块解析 / 模型流式问答的 HTTP 路由；浏览器半由 dsh.client 挂载。
+- insert:
+    - id: code-workbench
+      name: 'dsh-code-qa'
