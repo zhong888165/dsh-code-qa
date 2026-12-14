@@ -1,0 +1,6 @@
+url: https://github.com/zhong888165/dsh-code-qa
+name: zhong888165/dsh-code-qa
+category: ui
+description:
+  en: 'Split-pane code reader and Q&A workbench for DSH: a recursive folder tree with instant static digests and AI explanations on the left, and streaming questions about the whole folder (including every subfolder) on the right.'
+  zh: 左右分屏的代码阅读与问答插件：左侧是递归目录树，带本地静态解析与 AI 文件/文件夹讲解；右侧针对整个文件夹（含全部子目录）流式提问。
