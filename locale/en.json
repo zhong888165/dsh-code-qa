@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Code Q&A workbench",
+    "description": "Split view for reading code: after you pick one root folder, the left tree expands recursively through every subfolder, with instant digests and AI folder/file explanations, while the right half answers questions about that folder and everything below it with streaming replies. Code is read from this machine by the plugin's own Host routes; only the text you ask about is sent to the model you choose."
+  },
+  "sidebar": {
+    "label": "Code Q&A"
+  }
+}
