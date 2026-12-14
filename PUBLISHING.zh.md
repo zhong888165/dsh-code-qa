@@ -19,6 +19,9 @@
 | 目录条目文件 | `catalog-entry/zhong888165__dsh-code-qa.yml` → PR 中放到 `data/plugins/zhong888165__dsh-code-qa.yml` |
 | 分类 | `ui` |
 | 当前版本 | `1.3.0` |
+| npm 发布状态 | ✅ 已发布（`latest = 1.3.0`，16 个文件，tarball 可下载） |
+| 本机安装状态 | ✅ 已从 npm 注册表安装 `dsh-code-qa@1.3.0`（不再是 `link:` 本地链接） |
+| 目录 PR | ⏳ 待仓库创建满 24 小时（仓库 2026-12-14 21:25 +08 创建） |
 
 改名已经执行并重装完成：`package.json`、`cordis.patch.yml` 行名、`lib/client.js` 模块 id、`lib/index.js` 插件名都已是 `dsh-code-qa`；面板 id 仍是 `code-workbench`，本地历史与缓存不受影响。
 
