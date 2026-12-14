@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Code Q&amp;A workbench">
+  <title>Code Q&amp;A workbench</title>
+  <path d="M7.5 6.5h21a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4H15.5l-6.2 5.1a1 1 0 0 1-1.8-.8v-4.3h-.0a4 4 0 0 1-4-4v-11a4 4 0 0 1 4-4z"
+        fill="#3d6fb4" fill-opacity="0.16" stroke="#3d6fb4" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M13.2 12.6 9.6 16.5l3.6 3.9M22.8 12.6l3.6 3.9-3.6 3.9M19.6 11.4l-3.2 10.2"
+        fill="none" stroke="#3d6fb4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
